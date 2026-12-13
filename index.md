@@ -36,8 +36,7 @@ permalink: /
 </section>
 
 <section class="home-section">
-    <h2>Publications/Preprints</h2>
-    <p class="pub-note">Unless otherwise noted, authors are listed alphabetically.</p>
+    <h2>Publications</h2>
     <ol class="pub-list">
         <li>
             <span class="text-muted">(first author)</span>
