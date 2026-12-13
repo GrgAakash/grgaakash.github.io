@@ -47,7 +47,6 @@ permalink: /
             <a href="https://github.com/GrgAakash/Code-collection--REU-25/tree/main/SIHRS" target="_blank" rel="noopener noreferrer">[Code]</a>
         </li>
         <li>
-            <span class="text-muted">(first author)</span>
             <strong>A. Gurung</strong>, K. Lee, L. Li and N. A. Loehr.
             “Global Chain Decompositions in \(q,t\)-Catalan Combinatorics.”
             Preprint, 2026.
