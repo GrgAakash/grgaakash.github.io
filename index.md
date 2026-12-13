@@ -47,12 +47,6 @@ permalink: /
             <a href="https://github.com/GrgAakash/Code-collection--REU-25/tree/main/SIHRS" target="_blank" rel="noopener noreferrer">[Code]</a>
         </li>
         <li>
-            <strong>A. Gurung</strong>, K. Lee, L. Li and N. A. Loehr.
-            “Global Chain Decompositions in \(q,t\)-Catalan Combinatorics.”
-            Preprint, 2026.
-            <a href="https://hexagonmath.org/2612.01612v1" target="_blank" rel="noopener noreferrer">[Hexagon]</a>
-        </li>
-        <li>
             S. Bortz, <strong>A. Gurung</strong>, P. Hidalgo-Palencia and M. Hyde.
             “Characterization of parabolic rectifiability in terms of Jones’ square function.”
             Preprint, 2026.
