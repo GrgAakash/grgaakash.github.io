@@ -28,7 +28,7 @@ title: Research
                     <div class="research-item mb-4">
                         <h4>Combinatorial Perspective of \(q,t\)-Catalan Symmetry</h4>
                         <p class="text-muted">Feb 2025 - Present</p>
-                        <p>Working on the combinatorial proof of the \(q,t\)-Catalan symmetry.</p>
+                        <p>Proved the global chain conjecture explaining the symmetry of the \(q,t\)-Catalan polynomials.</p>
                         <p>Mentor: Professor Kyungyong Lee</p>
                     </div>
                 </div>
